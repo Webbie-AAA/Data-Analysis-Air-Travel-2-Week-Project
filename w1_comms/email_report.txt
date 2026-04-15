@@ -1,0 +1,22 @@
+Hi Graham,
+It was great catching up recently. I’ve finished diving into the flight dataset to get those answers ready for your AirCon presentation. There are some really compelling stories in the numbers—especially regarding where the industry should actually be spending its money to fix the delay problem.
+Here's a breakdown based on the data:
+1. How common and significant are the delays?
+The delays account for exactly one third of all flights at 33.6%. However, the vast majority of those are minor (less than an hour). Only about 4.79% of flights account for Major (1-3 hours) or Severe (3+ hours) delays. That latter group is the real target as these are the flights that actually break the traveler's day.
+2. Who suffers most?
+States: Maryland (MD): The clear outlier. With a 28.7% delay rate, it is performing nearly 13 percentage points worse than the national benchmark. This suggests a systemic infrastructure or congestion issue that more funding alone might not fix without a strategy shift. 
+Puerto Rico (PR): Despite having fewer flights (3,396), they are roughly 7% above the average.
+Florida (FL): This is the most significant from a volume perspective. Even with a massive load of 56,810 flights, they are still 6% above the benchmark. This confirms that their delays aren't just "because they're busy"—the system there is actually over-saturated.
+Airlines: 
+JetBlue: JetBlue currently has the highest percentage of significant delays at 28.13%. Notably, when they are delayed, they stay delayed—averaging over 50 minutes per incident.
+Southwest Airlines:While their delay rate (20.14%) is middle-of-the-pack, their sheer size makes them a massive contributor to system-wide congestion. They had over 25,500 significantly delayed flights in this period—more than any other airline by a wide margin.
+Airports:
+The Hub of Delays is the most significant outlier for a major hub, with a 31.64% delay rate. When you consider they handled over 8,400 flights, seeing nearly a third of them significantly delayed is a massive operational red flag.
+The Baltimore Problem: his explains our earlier "Maryland" data. BWI is single-handedly driving Maryland's poor performance with a 28.72% delay rate across 8,374 flights. It is clearly the primary bottleneck for the Mid-Atlantic region.
+3. What causes the delays?
+83% of all lost time comes from two sources. 
+Firstly, late aircrafts. This happens when a single aircraft starts the day late and never catches up. One late arrival ruins the next five flights for that plane. 
+Secondly, Carrier Delays, i.e. internal logistics. "Controllable" issues like maintenance, crew rest requirements, or cabin cleaning. Notably, this is the most frequent type of delay, affecting over 50,000 flights.
+Based on this analysis, for AirCon attendees as a collective to combat delays, they should focus their efforts/funding on mitigating the "Domino Effect" of Late Aircraft Delays and optimizing Carrier-controlled logistics, as these two factors alone represent over 4.2 million minutes of lost time and offer the greatest opportunity for systemic recovery.
+Best Regards,
+Umelbaneen

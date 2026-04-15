@@ -1,0 +1,22 @@
+- Hi Eve,
+- 
+- I've prioritised the warehouse cleanup as requested. I've altered the warehouse so that it's stable, consistent, and fully documented. I understand the priority is stability and documentation, so I have focused on "production-ready" fixes. I have also kept a detailed changelog of every exact query used so we can track the process and unwind/recreate if necessary in the future.
+- 
+- Note for reference: I have used Bold for table names and Italics for column names throughout this summary.
+- 
+- Summary of Alterations:
+- Standardising Entity Naming: The column for airline names was labelled airline_name, whereas the name columns for cities and states were simply called name. I renamed all columns referencing names of entities to [entity]_name. This applied to the city and state tables. This removes ambiguity during joins and makes the schema more intuitive.
+- 
+- Whitespace Sanitisation: I trimmed whitespace from the following column names in laser_incident and flight: laser_incident_id, flight_id, and taxi_out. This prevents syntax errors and the need for double-quoting caused by invisible leading or trailing spaces.
+- 
+- Referential Integrity (State Table): In the state table, there was a duplicate row for Texas (IDs 43 and 60). I identified that the city table used state_id as a foreign key and contained records linked to the duplicate ID. I updated the city table to point all records to the correct state_id and then safely deleted the redundant row from state.
+- 
+- Deduplication (Flight Table): There were multiple redundant records in flight. I reasoned that if the fl_date, op_unique_carrier, op_carrier_fl_num, origin, and dest were all identical, the row was a duplicate. I used ROW_NUMBER() window functions to identify and delete these duplicates while keeping the original records intact.
+- 
+- Enhanced Accessibility (Views): I created an easy-to-use VIEW named full_airport_details containing airport_id, airport_name, airport_code, city_name, and state_code. This view connects airport records with their city and state context.
+- 
+- Temporal Consolidation: In the laser_incident table, I created a new column called at. Combining the separate date_at and time_at columns into a single timestamp ensures each event is a complete fact. After migrating the data, I dropped the original redundant columns.
+- 
+- Structural Optimization: In the flight table, I removed redundant columns and those that could be derived from fl_date (such as year, quarter, month, and day_of_week). I also removed the flights column as it contained a constant value with no analytical entropy. I verified that op\_carrier was a duplicate of op_unique_carrier and that year2 was a duplicate of year before dropping the redundant copies.
+- 
+- Utility Feature: To ensure the database stays clean, I created a stored procedure called add_new_airport. This utility standardises new entries in the airport table by automatically using TRIM on the airport_name and forcing UPPER on airport_code.
